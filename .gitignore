@@ -1,0 +1,8 @@
+# Windows batch files
+*.bat
+
+# Uneccessary folders and Enviroment Variables
+data/
+*.env
+*.db
+*.sql
